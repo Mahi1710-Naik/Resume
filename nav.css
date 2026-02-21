@@ -1,0 +1,25 @@
+nav{
+    background-color:aqua;
+    padding: 10px;
+}
+ul{
+    display: flex;
+    justify-content: right;
+    gap: 30px;
+
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+footer{
+    background-color: red;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}

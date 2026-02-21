@@ -1,0 +1,74 @@
+body {
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.6;
+        margin: 0;
+        padding: 0;
+        background: #f4f6f9;
+    }
+
+    .container {
+        max-width: 850px;
+        margin: 40px auto;
+        background: #ffffff;
+        padding: 40px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+        font-size: 28px;
+        margin-bottom: 5px;
+    }
+
+    .contact {
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    h2 {
+        font-size: 18px;
+        border-bottom: 2px solid #2c3e50;
+        padding-bottom: 5px;
+        margin-top: 25px;
+        margin-bottom: 10px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .job-title {
+        font-weight: bold;
+    }
+
+    .company {
+        font-style: italic;
+    }
+
+    ul {
+        margin: 5px 0 15px 20px;
+    }
+
+    li {
+        margin-bottom: 6px;
+    }
+
+    .skills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .skill-item {
+        background: #e8eef5;
+        padding: 6px 10px;
+        border-radius: 4px;
+        font-size: 14px;
+    }
+
+    @media print {
+        body {
+            background: white;
+        }
+        .container {
+            box-shadow: none;
+            margin: 0;
+        }
+}
